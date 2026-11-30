@@ -70,7 +70,7 @@
 |---|---|---|
 | [Farm to Market](https://github.com/NasamuAlhassan/F2M) | Farmer marketplace that works over USSD, voice calls and SMS | Working prototype, 170 tests |
 | [Ghana AI-NCD Navigator](https://github.com/NasamuAlhassan/NCD) | Risk layer for non-communicable diseases on DHIS2 | Connected prototype |
-| Kyerɛ Me | Mobile Money scam awareness tailored to who is listening (team ECOP) | Hackathon build, Nov 2026 |
+| Kyerɛ Me | Mobile Money scam-awareness videos and voice notes tailored to each viewer, with team ECOP | Top-five finalist, InnoFemme MoMo Fraud Hackathon, Nov 2026 |
 | RBAS | Biosafety permit system for the National Biosafety Authority | Client project |
 | Mabia Voice Line | Voice line for the SafeTech Africa HackLab | Hackathon submission |
 
@@ -90,7 +90,7 @@ KasaVoice · Zigi Voice · Wake the Word · Editorial Board Hub · WhatsApp Agen
 
 ## Recognition
 
-<img src="./assets/recognition.svg" width="100%" alt="Top-five finalist, MTN Ghana Tɛkyerɛma Pa Hackathon, Oct 2026. Preprint posted on Research Square, Nov 2026. Presented at a Google Research Africa Student Tech-Talk, Jul 2026. MTN Ghana Foundation Bright Scholarship, 2026. Claude for Open Source Program, Anthropic, 2026. Official Ambassador, International Organization of Youth, 2026 to 2027.">
+<img src="./assets/recognition.svg" width="100%" alt="Top-five finalist twice: MTN Ghana Tɛkyerɛma Pa Hackathon with Nexus, Oct 2026, and InnoFemme MoMo Fraud Hackathon with Kyerɛ Me, Nov 2026. Preprint posted on Research Square, Nov 2026. Presented at a Google Research Africa Student Tech-Talk, Jul 2026. MTN Ghana Foundation Bright Scholarship, 2026. Claude for Open Source Program, Anthropic, 2026. Official Ambassador, International Organization of Youth, 2026 to 2027.">
 
 <table>
 <tr>

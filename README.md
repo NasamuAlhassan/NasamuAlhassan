@@ -1,156 +1,122 @@
-<div align="center">
+<a href="https://prince-alhassan.vercel.app"><img src="./assets/header.svg" width="100%" alt="Prince Nasamu Alhassan. Accessibility and language technology for Africa. Lead Researcher, Northern Languages at the University of Ghana HCI Lab; affiliated NLP researcher with GhanaNLP."></a>
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:1a1a2e,50:16213e,100:0f3460&height=200&section=header&text=Prince%20Nasamu%20Alhassan&fontSize=40&fontColor=e94560&animation=fadeIn&fontAlignY=38&desc=Accessibility%20and%20language%20technology%20for%20Africa&descAlignY=60&descColor=a8dadc" />
+<p align="center">
+<a href="https://prince-alhassan.vercel.app"><img src="https://img.shields.io/badge/Portfolio-prince--alhassan.vercel.app-10b981?style=for-the-badge&labelColor=0b0f14&logo=vercel&logoColor=white" alt="Portfolio"></a> <a href="https://prince-alhassan.vercel.app/Resume.pdf"><img src="https://img.shields.io/badge/CV-PDF-f5b841?style=for-the-badge&labelColor=0b0f14" alt="CV (PDF)"></a> <a href="https://huggingface.co/PrinceAlhassanNasamu"><img src="https://img.shields.io/badge/Hugging%20Face-PrinceAlhassanNasamu-FFD21E?style=for-the-badge&labelColor=0b0f14&logo=huggingface&logoColor=FFD21E" alt="Hugging Face"></a> <a href="https://linkedin.com/in/alhassan-prince"><img src="https://img.shields.io/badge/LinkedIn-alhassan--prince-38bdf8?style=for-the-badge&labelColor=0b0f14" alt="LinkedIn"></a> <a href="mailto:pnalhassan@gmail.com"><img src="https://img.shields.io/badge/Email-pnalhassan@gmail.com-fb7185?style=for-the-badge&labelColor=0b0f14&logo=gmail&logoColor=white" alt="Email"></a>
+</p>
 
-[![Typing SVG](https://readme-typing-svg.herokuapp.com?font=JetBrains+Mono&size=18&duration=3000&pause=800&color=E94560&center=true&vCenter=true&multiline=true&width=700&height=80&lines=Voice+assistants+for+blind+and+low-vision+users;Speech+and+translation+models+for+African+languages;Lead+Researcher%2C+Northern+Languages+%40+UG+HCI+Lab)](https://git.io/typing-svg)
-
-</div>
-
-## About
-
-I'm an independent researcher in Accra, originally from Bawku in the Upper East Region. I build accessibility tools and language technology for African languages. Most of that means training speech, translation and voice models, then building the apps people actually use them through.
-
-I lead research on northern languages at the University of Ghana HCI Lab and I'm an affiliated NLP researcher with [GhanaNLP](https://github.com/GhanaNLP). I also build with the Claude Builders Club at UG, where I lead our hackathon team. I study Mathematical Sciences with Computer Science at the University of Ghana, Legon (CGPA 4.0/4.0).
+<img src="./assets/about.svg" width="100%" alt="whoami: Prince Nasamu Alhassan, independent researcher in Accra, from Bawku. Now: Lead Researcher, Northern Languages, HCI Lab, University of Ghana; affiliated NLP researcher, GhanaNLP; builder and hackathon team lead, Claude Builders Club, UG. Languages: Kusaal, English, Twi, Ewe, Hausa, Dagbani. Focus: speech recognition, text-to-speech, translation, voice agents, accessibility. Study: BSc Mathematical Sciences with Computer Science, University of Ghana, CGPA 4.0/4.0.">
 
 ## Nexus
 
-Nexus (formerly Tɛkyerɛma AI) is a voice-first Android assistant for blind and low-vision users. It speaks Asante Twi and Ghanaian English and handles Mobile Money, messages, calls and some app use. When a payment reaches the PIN step, Nexus stops and the user types the PIN in privately.
+<a href="https://drive.google.com/file/d/1w4fU-1mnp789gmVBlWaZALNAinRliDP1/view"><img src="./assets/nexus.svg" width="100%" alt="Nexus, formerly Tɛkyerɛma AI: a voice-first Android assistant for blind and low-vision users in Asante Twi and Ghanaian English. It hears a request, understands it, plans, acts inside the phone, checks each step and stops at the PIN, which the user enters privately. It reads messages and documents aloud, describes images, recognises cedi notes, makes calls and works inside other apps. 2,000+ automated tests, runs on a 3 GB Samsung Galaxy A20e, 40 rehearsal runs, 0 PINs in the logs. Top-five finalist, MTN Ghana Tɛkyerɛma Pa Hackathon 2026."></a>
 
-It runs on a Samsung Galaxy A20e, a budget phone, and has more than 2,000 automated tests. Nexus was a top-five finalist at the MTN Ghana Tɛkyerɛma Pa Hackathon 2026, built with the UG HCI Lab.
-
-[Watch the demo](https://drive.google.com/file/d/1w4fU-1mnp789gmVBlWaZALNAinRliDP1/view) · [Download the APK (1.1 GB)](https://drive.google.com/file/d/1m0UvroYYty5xisGbC0HXehdJRM1nNftS/view)
+<p align="center">
+<a href="https://drive.google.com/file/d/1w4fU-1mnp789gmVBlWaZALNAinRliDP1/view"><b>Watch a blind user run Nexus</b></a> ·
+<a href="https://drive.google.com/file/d/171L07fyBxVv_R757-_4WdEzF0Mk-RmL9/view">More features at work</a> ·
+<a href="https://drive.google.com/file/d/1m0UvroYYty5xisGbC0HXehdJRM1nNftS/view">Download the APK (1.1 GB)</a>
+</p>
 
 ## Live apps
 
-| App | What it does |
-|---|---|
-| [Tɛkyerɛma Language Service](https://huggingface.co/spaces/PrinceAlhassanNasamu/tekyerema-lang) | Speech for six Ghanaian languages |
-| [Mabia AI](https://mabia-ai.vercel.app) | Maternal and child health outreach over GSM |
-| [CampusLink](https://campus-link-sigma.vercel.app) | Student verification, piloting at UG Legon |
-| [Forge](https://forge-study-theta.vercel.app) | AI study scheduler |
-| [Dawuro](https://dawuro.vercel.app) | Scripture sent as WhatsApp voice notes |
-| [GreenReS: Climate Now](https://green-res.vercel.app) | Climate app built for the GreenRes Hackathon |
+<p align="center">
+<a href="https://huggingface.co/spaces/PrinceAlhassanNasamu/tekyerema-lang"><img src="./assets/cards/tekyerema.svg" width="49%" alt="Tɛkyerɛma Language Service: speech recognition and speech output for six Ghanaian languages, live on Hugging Face"></a>
+<a href="https://mabia-ai.vercel.app"><img src="./assets/cards/mabia.svg" width="49%" alt="Mabia AI: voice-first maternal and child health outreach over plain GSM"></a>
+<a href="https://campus-link-sigma.vercel.app"><img src="./assets/cards/campuslink.svg" width="49%" alt="CampusLink: verified student connection, piloting at UG Legon"></a>
+<a href="https://forge-study-theta.vercel.app"><img src="./assets/cards/forge.svg" width="49%" alt="Forge: an AI study scheduler built in 48 hours"></a>
+<a href="https://dawuro.vercel.app"><img src="./assets/cards/dawuro.svg" width="49%" alt="Dawuro: scripture as a WhatsApp voice note in your own language"></a>
+<a href="https://green-res.vercel.app"><img src="./assets/cards/greenres.svg" width="49%" alt="GreenReS Climate Now: one practical climate action a day"></a>
+</p>
 
 ## Research
 
-### Kusaal-English machine translation
+<p align="center">
+<a href="https://github.com/NasamuAlhassan/kusaal-mt"><img src="./assets/cards/kusaal-mt.svg" width="49%" alt="Kusaal-English translation: 47.73 BLEU Kusaal to English on the frozen Kusaal Wikipedia benchmark; corpus of about 48,000 pairs"></a>
+<a href="https://github.com/NasamuAlhassan/kusaal-asr"><img src="./assets/cards/kusaal-asr.svg" width="49%" alt="Kusaal speech recognition: 30.41% WER on held-out books; 81.7 hours, 30,820 verse clips"></a>
+</p>
 
-A Kusaal-English parallel corpus of about 48,000 pairs, released under CC BY 4.0. Around 13,659 of those pairs were mined from Kusaal Wikipedia, which brings encyclopedic text into a corpus that started out mostly as scripture. The fine-tuned NLLB-200 (600M) model scores 47.73 BLEU from Kusaal to English on the Kusaal Wikipedia benchmark.
+<img src="./assets/bench.svg" width="100%" alt="In progress: KASA-42, one speech model for 42 Ghanaian languages; Kusaal TTS that restores the vowels the old voice dropped; a Twi-native language model; a consent-first clinical scribe in Twi and English.">
 
-Preprint: *Machine Translation for Kusaal: A Parallel Corpus and an Open-Source System* (Research Square)
+**Preprint:** [Machine Translation for Kusaal: A Parallel Corpus and an Open-Source System](https://www.researchsquare.com/article/rs-11887406/v1) (Research Square, Nov 2026)
 
-[Model](https://huggingface.co/PrinceAlhassanNasamu/kusaal-nllb-600M) · [Corpus](https://huggingface.co/datasets/PrinceAlhassanNasamu/kusaal-english-parallel-corpus) · [Benchmark](https://huggingface.co/datasets/PrinceAlhassanNasamu/kusaal-wikipedia-benchmark) · [Demo](https://huggingface.co/spaces/PrinceAlhassanNasamu/kusaal-mt) · [Code](https://github.com/NasamuAlhassan/kusaal-mt)
-
-### Kusaal speech recognition
-
-The speech corpus has 30,820 verse-level clips, 81.7 hours in total, recorded at 16 kHz mono. A Whisper-small model with LoRA trained on it gets 30.41% WER on books it never saw during training.
-
-[Model](https://huggingface.co/PrinceAlhassanNasamu/kusaal-whisper-small-lora) · [Dataset](https://huggingface.co/datasets/PrinceAlhassanNasamu/kusaal-asr-dataset) · [Demo](https://huggingface.co/spaces/PrinceAlhassanNasamu/kusaal-asr) · [Code](https://github.com/NasamuAlhassan/kusaal-asr)
-
-### In progress
-
-- KASA-42, one speech model for 42 Ghanaian languages
-- Kusaal text-to-speech that restores missing vowels
-- A Twi language model and voice assistant
-- A multilingual ambient clinical scribe (research prototype)
-
-### Papers and talks
-
-Three papers are in preparation with Dr. Anthony Agoswin Musah (University of Education, Winneba):
-
-- *The Kusaal Wikipedia Parallel Corpus*
-- *Beyond Religious Texts: Improving Kusaal-English Machine Translation through Wikipedia Corpus Mining*
-- *Anchor-First, MT-Bridged Alignment for Parallel Corpus Construction in Low-Resource African Languages*
-
-I presented the translation work at the Google Research Africa Monthly Student Tech-Talk (AICC Accra, 31 July 2026) and at a GhanaNLP community session.
+**In preparation** with Dr. Anthony Agoswin Musah (University of Education, Winneba):
+*The Kusaal Wikipedia Parallel Corpus* ·
+*Beyond Religious Texts: Improving Kusaal-English Machine Translation through Wikipedia Corpus Mining* ·
+*Anchor-First, MT-Bridged Alignment for Parallel Corpus Construction in Low-Resource African Languages*
 
 ## Open models and data
 
-Everything below is on [Hugging Face](https://huggingface.co/PrinceAlhassanNasamu). Licences differ, so check each card before you reuse something.
+<p>
+<a href="https://huggingface.co/PrinceAlhassanNasamu/kusaal-nllb-600M"><img src="https://img.shields.io/badge/kusaal--nllb--600M-model-10b981?style=flat-square&labelColor=0b0f14&logo=huggingface&logoColor=FFD21E" alt="kusaal-nllb-600M (model) on Hugging Face"></a>
+<a href="https://huggingface.co/PrinceAlhassanNasamu/kusaal-whisper-small-lora"><img src="https://img.shields.io/badge/kusaal--whisper--small--lora-model-10b981?style=flat-square&labelColor=0b0f14&logo=huggingface&logoColor=FFD21E" alt="kusaal-whisper-small-lora (model) on Hugging Face"></a>
+<a href="https://huggingface.co/PrinceAlhassanNasamu/tekyerema-asr-ctc-kus-v2"><img src="https://img.shields.io/badge/tekyerema--asr--ctc--kus--v2-model-10b981?style=flat-square&labelColor=0b0f14&logo=huggingface&logoColor=FFD21E" alt="tekyerema-asr-ctc-kus-v2 (model) on Hugging Face"></a>
+<a href="https://huggingface.co/PrinceAlhassanNasamu/tekyerema-asr-ctc-twi-v2"><img src="https://img.shields.io/badge/tekyerema--asr--ctc--twi--v2-model-10b981?style=flat-square&labelColor=0b0f14&logo=huggingface&logoColor=FFD21E" alt="tekyerema-asr-ctc-twi-v2 (model) on Hugging Face"></a>
+<a href="https://huggingface.co/PrinceAlhassanNasamu/tekyerema-tts-kus"><img src="https://img.shields.io/badge/tekyerema--tts--kus-model-10b981?style=flat-square&labelColor=0b0f14&logo=huggingface&logoColor=FFD21E" alt="tekyerema-tts-kus (model) on Hugging Face"></a>
+<a href="https://huggingface.co/PrinceAlhassanNasamu/kasa42-asr"><img src="https://img.shields.io/badge/kasa42--asr-model-10b981?style=flat-square&labelColor=0b0f14&logo=huggingface&logoColor=FFD21E" alt="kasa42-asr (model) on Hugging Face"></a>
+<br>
+<a href="https://huggingface.co/datasets/PrinceAlhassanNasamu/kusaal-english-parallel-corpus"><img src="https://img.shields.io/badge/kusaal--english--parallel--corpus-dataset-38bdf8?style=flat-square&labelColor=0b0f14&logo=huggingface&logoColor=FFD21E" alt="kusaal-english-parallel-corpus (dataset) on Hugging Face"></a>
+<a href="https://huggingface.co/datasets/PrinceAlhassanNasamu/kusaal-wikipedia-benchmark"><img src="https://img.shields.io/badge/kusaal--wikipedia--benchmark-dataset-38bdf8?style=flat-square&labelColor=0b0f14&logo=huggingface&logoColor=FFD21E" alt="kusaal-wikipedia-benchmark (dataset) on Hugging Face"></a>
+<a href="https://huggingface.co/datasets/PrinceAlhassanNasamu/kusaal-asr-dataset"><img src="https://img.shields.io/badge/kusaal--asr--dataset-dataset-38bdf8?style=flat-square&labelColor=0b0f14&logo=huggingface&logoColor=FFD21E" alt="kusaal-asr-dataset (dataset) on Hugging Face"></a>
+<br>
+<a href="https://huggingface.co/spaces/PrinceAlhassanNasamu/kusaal-mt"><img src="https://img.shields.io/badge/kusaal--mt-demo-f5b841?style=flat-square&labelColor=0b0f14&logo=huggingface&logoColor=FFD21E" alt="kusaal-mt (demo) on Hugging Face"></a>
+<a href="https://huggingface.co/spaces/PrinceAlhassanNasamu/kusaal-asr"><img src="https://img.shields.io/badge/kusaal--asr-demo-f5b841?style=flat-square&labelColor=0b0f14&logo=huggingface&logoColor=FFD21E" alt="kusaal-asr (demo) on Hugging Face"></a>
+<a href="https://huggingface.co/spaces/PrinceAlhassanNasamu/tekyerema-lang"><img src="https://img.shields.io/badge/tekyerema--lang-demo-f5b841?style=flat-square&labelColor=0b0f14&logo=huggingface&logoColor=FFD21E" alt="tekyerema-lang (demo) on Hugging Face"></a>
+</p>
 
-| | |
-|---|---|
-| Models | [kusaal-nllb-600M](https://huggingface.co/PrinceAlhassanNasamu/kusaal-nllb-600M) · [kusaal-whisper-small-lora](https://huggingface.co/PrinceAlhassanNasamu/kusaal-whisper-small-lora) · [tekyerema-asr-ctc-kus-v2](https://huggingface.co/PrinceAlhassanNasamu/tekyerema-asr-ctc-kus-v2) · [tekyerema-asr-ctc-twi-v2](https://huggingface.co/PrinceAlhassanNasamu/tekyerema-asr-ctc-twi-v2) · [tekyerema-tts-kus](https://huggingface.co/PrinceAlhassanNasamu/tekyerema-tts-kus) · [kasa42-asr](https://huggingface.co/PrinceAlhassanNasamu/kasa42-asr) |
-| Datasets | [kusaal-english-parallel-corpus](https://huggingface.co/datasets/PrinceAlhassanNasamu/kusaal-english-parallel-corpus) · [kusaal-wikipedia-benchmark](https://huggingface.co/datasets/PrinceAlhassanNasamu/kusaal-wikipedia-benchmark) · [kusaal-asr-dataset](https://huggingface.co/datasets/PrinceAlhassanNasamu/kusaal-asr-dataset) |
-| Demos | [kusaal-mt](https://huggingface.co/spaces/PrinceAlhassanNasamu/kusaal-mt) · [kusaal-asr](https://huggingface.co/spaces/PrinceAlhassanNasamu/kusaal-asr) · [tekyerema-lang](https://huggingface.co/spaces/PrinceAlhassanNasamu/tekyerema-lang) |
+<sub>Licences differ between models and datasets, so check each card before you reuse something.</sub>
 
 ## Other builds
 
 | Project | What it is | Status |
 |---|---|---|
-| [Farm to Market](https://github.com/NasamuAlhassan/F2M) | USSD-first platform linking farmers to buyers | Working prototype, 170 tests passing |
+| [Farm to Market](https://github.com/NasamuAlhassan/F2M) | Farmer marketplace that works over USSD, voice calls and SMS | Working prototype, 170 tests |
 | [Ghana AI-NCD Navigator](https://github.com/NasamuAlhassan/NCD) | Risk layer for non-communicable diseases on DHIS2 | Connected prototype |
+| Kyerɛ Me | Mobile Money scam awareness tailored to who is listening (team ECOP) | Hackathon build, Nov 2026 |
 | RBAS | Biosafety permit system for the National Biosafety Authority | Client project |
-| Mabia Voice Line | Voice line built for the SafeTech Africa HackLab | Hackathon submission |
+| Mabia Voice Line | Voice line for the SafeTech Africa HackLab | Hackathon submission |
 
 <details>
 <summary>Earlier and hackathon builds</summary>
-
-KasaVoice, Zigi Voice, Wake the Word, Editorial Board Hub, WhatsApp Agent Dashboard, DecodeLabs Climate Data Pipeline, NSMQ Team Selection Platform, FieldMind, HyperFlow Risk Agent, Nasamu Workspace, VerifiQ.
-
+<br>
+KasaVoice · Zigi Voice · Wake the Word · Editorial Board Hub · WhatsApp Agent Dashboard · DecodeLabs Climate Data Pipeline · NSMQ Team Selection Platform · FieldMind · HyperFlow Risk Agent · Nasamu Workspace · VerifiQ
 </details>
-
-## Where this is going
-
-- Sodown, community-owned speech infrastructure (concept)
-- Speech data and models for the Mabia languages (planned)
-- A multilingual ambient clinical scribe (exploring a pilot)
-- AI safety evaluation in low-resource languages (concept)
-
-## Recognition
-
-- Top-five finalist, MTN Ghana Tɛkyerɛma Pa Hackathon (Oct 2026)
-- MTN Ghana Foundation Bright Scholarship (2026)
-- Claude for Open Source Program, Anthropic (2026)
-- Official Ambassador, International Organization of Youth (2026 to 2027)
-- TechCrush Data Science Bootcamp Scholarship (2026)
 
 ## Stack
 
-On the ML side I work with NLLB-200, Whisper with LoRA and QLoRA, w2v-BERT 2.0 and CTC, plus back-translation and parallel-corpus mining. I evaluate with BLEU, chrF++ and WER.
+<img src="./assets/stack.svg" width="100%" alt="Speech and ML: NLLB-200, Whisper, LoRA and QLoRA, w2v-BERT 2.0, CTC, VITS, F5-TTS, MMS, back-translation, corpus mining, language ID, BLEU, chrF++, WER, PyTorch, Transformers. Product engineering: Python, FastAPI, TypeScript, React, Next.js, React Native, Expo, Flutter, Android, Supabase, PostgreSQL, Docker, Vercel, Africa's Talking, USSD and IVR, DHIS2, FHIR.">
 
-<div align="center">
+<p align="center">
+<img src="https://skillicons.dev/icons?i=py,pytorch,fastapi,ts,react,nextjs,flutter,androidstudio,supabase,postgres,docker,vercel,git,linux&theme=dark" alt="Python, PyTorch, FastAPI, TypeScript, React, Next.js, Flutter, Android Studio, Supabase, PostgreSQL, Docker, Vercel, Git, Linux">
+</p>
 
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
-![PyTorch](https://img.shields.io/badge/PyTorch-EE4C2C?style=for-the-badge&logo=pytorch&logoColor=white)
-![HuggingFace](https://img.shields.io/badge/🤗%20HuggingFace-FFD21E?style=for-the-badge&logoColor=black)
-![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white)
-![TypeScript](https://img.shields.io/badge/TypeScript-007ACC?style=for-the-badge&logo=typescript&logoColor=white)
-![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
-![Next.js](https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=nextdotjs&logoColor=white)
-![Expo](https://img.shields.io/badge/Expo-000020?style=for-the-badge&logo=expo&logoColor=white)
-![Flutter](https://img.shields.io/badge/Flutter-02569B?style=for-the-badge&logo=flutter&logoColor=white)
-![Android](https://img.shields.io/badge/Android-3DDC84?style=for-the-badge&logo=android&logoColor=white)
-![Supabase](https://img.shields.io/badge/Supabase-3ECF8E?style=for-the-badge&logo=supabase&logoColor=white)
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-316192?style=for-the-badge&logo=postgresql&logoColor=white)
-![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
-![Vercel](https://img.shields.io/badge/Vercel-000000?style=for-the-badge&logo=vercel&logoColor=white)
+## Recognition
 
-</div>
+<img src="./assets/recognition.svg" width="100%" alt="Top-five finalist, MTN Ghana Tɛkyerɛma Pa Hackathon, Oct 2026. Preprint posted on Research Square, Nov 2026. Presented at a Google Research Africa Student Tech-Talk, Jul 2026. MTN Ghana Foundation Bright Scholarship, 2026. Claude for Open Source Program, Anthropic, 2026. Official Ambassador, International Organization of Youth, 2026 to 2027.">
 
-I also use Africa's Talking, DHIS2 and FHIR. I speak Kusaal and English natively and have done project work in Twi, Dagbani, Ewe and Hausa.
+<table>
+<tr>
+<td width="33%"><img src="./assets/moments/nexus-pitch.jpg" alt="Prince presenting Nexus at the Tɛkyerɛma Pa Hackathon grand finale, University of Ghana"><br><sub>Presenting Nexus at the Tɛkyerɛma Pa grand finale, Oct 2026</sub></td>
+<td width="33%"><img src="./assets/moments/team-nexus.jpg" alt="Team Nexus at the podium, Tɛkyerɛma Pa Hackathon 2026"><br><sub>Team Nexus at the podium</sub></td>
+<td width="33%"><img src="./assets/moments/tech-talk.jpg" alt="Group photo after presenting Kusaal-English MT work at the Google Research Africa Student Tech-Talk in Accra"><br><sub>After the Student Tech-Talk, Accra, Jul 2026</sub></td>
+</tr>
+</table>
 
-## GitHub stats
+## Activity
 
-<div align="center">
+<img src="https://raw.githubusercontent.com/NasamuAlhassan/NasamuAlhassan/output/stats.svg" width="100%" alt="Live GitHub stats for NasamuAlhassan: contributions, streaks, repositories and top languages, refreshed daily">
 
-<img height="180em" src="https://github-readme-stats.vercel.app/api?username=NasamuAlhassan&show_icons=true&theme=tokyonight&include_all_commits=true&count_private=true&border_color=e94560&title_color=e94560&icon_color=a8dadc"/>
-<img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=NasamuAlhassan&layout=compact&langs_count=8&theme=tokyonight&border_color=e94560&title_color=e94560"/>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/NasamuAlhassan/NasamuAlhassan/output/snake-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/NasamuAlhassan/NasamuAlhassan/output/snake.svg">
+  <img src="https://raw.githubusercontent.com/NasamuAlhassan/NasamuAlhassan/output/snake.svg" width="100%" alt="A snake eating the contribution graph">
+</picture>
 
-</div>
+---
 
-## Get in touch
+<p align="center">
+If you work on low-resource speech, accessibility or language data, I'd like to hear from you:
+<a href="mailto:pnalhassan@gmail.com">pnalhassan@gmail.com</a>
+</p>
 
-If you work on low-resource speech, accessibility or language data, I'd like to hear from you.
+<img src="./assets/footer.svg" width="100%" alt="">
 
-<div align="center">
-
-[![Portfolio](https://img.shields.io/badge/Portfolio-0f3460?style=for-the-badge&logo=vercel&logoColor=white)](https://prince-alhassan.vercel.app)
-[![CV](https://img.shields.io/badge/CV-e94560?style=for-the-badge&logo=readthedocs&logoColor=white)](https://prince-alhassan.vercel.app/Resume.pdf)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/alhassan-prince)
-[![HuggingFace](https://img.shields.io/badge/🤗%20HuggingFace-FFD21E?style=for-the-badge&logoColor=black)](https://huggingface.co/PrinceAlhassanNasamu)
-[![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:pnalhassan@gmail.com)
-
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f3460,50:16213e,100:1a1a2e&height=120&section=footer" />
-
-</div>
+<p align="center"><img src="https://komarev.com/ghpvc/?username=NasamuAlhassan&style=flat-square&color=10b981&label=profile+views" alt="Profile views"></p>
